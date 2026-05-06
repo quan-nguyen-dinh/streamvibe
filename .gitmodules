@@ -1,0 +1,6 @@
+[submodule "api"]
+	path = api
+	url = https://github.com/quan-nguyen-dinh/streamvibe-api
+[submodule "client"]
+	path = client
+	url = https://github.com/quan-nguyen-dinh/streamvibe-client
